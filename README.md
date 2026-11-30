@@ -4,7 +4,7 @@
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-Assessing the predictability of sound-frequency time series using nonlinear time-series analysis and machine learning.
+Assessing the short-horizon predictability of real-world noise waveforms using nonlinear time-series analysis and machine learning
 
 ## Project Organization
 
