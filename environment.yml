@@ -13,10 +13,14 @@ dependencies:
   - notebook
   - numpy
   - pandas
+  - scipy
   - scikit-learn
+  - pytorch
+  - python-soundfile
   - ruff
   - pytest
   - pip:
     - python-dotenv
     - mkdocs
+    - nolds
     - -e .
