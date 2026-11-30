@@ -5,7 +5,8 @@ build-backend = "flit_core.buildapi"
 [project]
 name = "notise"
 version = "0.0.1"
-description = "Assessing the predictability of sound-frequency time series using nonlinear time-series analysis and machine learning."
+# description = "Assessing the predictability of sound-frequency time series using nonlinear time-series analysis and machine learning."
+description = "Assessing the short-horizon predictability of real-world noise waveforms using nonlinear time-series analysis and machine learning, as groundwork for real-time active noise cancellation."
 authors = [
   { name = "Triquetron" },
 ]
